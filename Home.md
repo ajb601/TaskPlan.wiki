@@ -3,7 +3,7 @@
 <!---
 Intro
 --->
-## About Us
+# About Us
 
 TaskPlan is a simple and intuitive app designed to help you manage your tasks effectively. Whether it's work-related projects or personal to-dos, TaskPlan has got you covered.
 Features
@@ -20,17 +20,26 @@ A full-stack diagram showing interactions among front end(s), backend
 any)), and any external web APIs that the app uses;
 --->
 
+# How TaskPlan Works
+## Full-stack Diagram
+
 
 <!---
 The database schema
 --->
 
+## Database Schema
 
 <!---
-Subsections on each cloud function showing its code and explaining it.
+Screenshots of app screens and their supporting blocks. Complex blocks
+are to have their own screenshot and subsection explaining them in
+detail.
 --->
+
+## App Screens and Code
 
 
 <!---
 Whatever else a developer would need to contribute to your app.
 --->
+# Contribute
