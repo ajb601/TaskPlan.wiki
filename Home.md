@@ -23,6 +23,7 @@ any)), and any external web APIs that the app uses;
 # How TaskPlan Works
 ## Full-stack Diagram
 
+![TaskPlan Full-stack Diagram](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskPlan%20Wiki%20Diagram.png)
 
 <!---
 The database schema
