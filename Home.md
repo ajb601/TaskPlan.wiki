@@ -45,28 +45,22 @@ detail.
 ### TaskPlanSignIn1
 ![TaskPlan SignIn1](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskPlanSignIn1.png)
 
-### TaskPlanHome1
+### TaskPlanHome
 ![TaskPlanHome1](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskPlanHome1.png)
 
-### TaskPlanHome2
 ![TaskPlanHome2](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskPlanHome2.png)
 
-### TaskPlanHome3
 ![TaskPlanHome3](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskPlanHome3.png)
 
-### TaskPlanHome4
 ![https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskPlanHome4.png](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskPlanHome4.png)
 
-## TaskPlanTaskInputScreen1 (1/4)
+## TaskPlanTaskInputScreen
 ![TaskPlanInputScreen1](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskInputScreen1.png)
 
-## TaskPlanTaskInputScreen2 (2/4)
 ![TaskPlanInputScreen2](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskInputScreen2.png)
 
-## TaskPlanTaskInputScreen3 (3/4)
 ![TaskPlanInputScreen3](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskInputScreen3.png)
 
-## TaskPlanTaskInputScreen4 (4/4)
 ![TaskPlanInputScreen4](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskInputScreen4.png)
 
 <!---
