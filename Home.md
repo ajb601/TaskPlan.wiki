@@ -29,7 +29,77 @@ any)), and any external web APIs that the app uses;
 The database schema
 --->
 
-## Database Schema
+## Firebase Realtime Database Schema
+Here are how TaskPlan's database structure is designed and implement in the Firebase Realtime Database. Developers can use the provided schema and database layout to use TaskPlan database storage and entries
+### JSON Schema
+```
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "patternProperties": {
+    "^[A-Za-z0-9]+$|^null$": {
+      "type": "object",
+      "patternProperties": {
+        "^.+$": {
+          "type": "object",
+          "properties": {
+            "Date": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "Details": {
+              "type": "string"
+            },
+            "Location": {
+              "type": "object",
+              "properties": {
+                "Address": {
+                  "type": "string"
+                },
+                "Mode": {
+                  "type": "object",
+                  "properties": {
+                    "Car": { "type": "boolean" },
+                    "Train": { "type": "boolean" },
+                    "Walk": { "type": "boolean" }
+                  },
+                  "required": ["Car", "Walk"],
+                  "additionalProperties": false
+                }
+              },
+              "required": ["Address", "Mode"]
+            },
+            "Task Name": {
+              "type": "string"
+            },
+            "Time": {
+              "type": "string"
+            },
+            "Repeats": {
+              "type": "object",
+              "properties": {
+                "Monday": { "type": "boolean" },
+                "Tuesday": { "type": "boolean" },
+                "Wednesday": { "type": "boolean" },
+                "Thursday": { "type": "boolean" },
+                "Friday": { "type": "boolean" },
+                "Saturday": { "type": "boolean" },
+                "Sunday": { "type": "boolean" }
+              },
+              "additionalProperties": false
+            }
+          },
+          "required": ["Date", "Task Name", "Time"],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}
+```
+### How the schema is seen in the database
+[TaskPlan Firebase Schema Screenshot](https://github.com/ajb601/TaskPlan/blob/main/docs/images/taskplanschemafirebase.png)
 
 <!---
 Screenshots of app screens and their supporting blocks. Complex blocks
@@ -52,7 +122,7 @@ detail.
 
 ![TaskPlanHome3](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskPlanHome3.png)
 
-![https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskPlanHome4.png](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskPlanHome4.png)
+![TaskPlanHome4](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskPlanHome4.png)
 
 ## TaskPlanTaskInputScreen
 ![TaskPlanInputScreen1](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskInputScreen1.png)
@@ -67,3 +137,8 @@ detail.
 Whatever else a developer would need to contribute to your app.
 --->
 # Contribute
+Developers can contribute to the TaskPlan app by:
+1. Clone the Github Repo
+2. Use the [thunkd tool](https://github.com/SupurCalvinHiggins/thunkd) to upload/push the TaskPlan app to your own new Thunkable project
+3. When finished adding your edits, pull your modified app using thunkd, then add your modified files to a new branch on the TaskPlan repo
+4. Create a pull request for your now branch, where your modified app will be reviewed by the team, then merged to the main app branch if approved
