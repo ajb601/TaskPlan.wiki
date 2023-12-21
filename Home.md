@@ -116,6 +116,10 @@ detail.
 ![TaskPlan SignIn1](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskPlanSignIn1.png)
 
 ### TaskPlanHome
+TaskPlanHome is the primary screen within the TaskPlan app. In the TaskPlanHome code blocks is where the travel time for a task 
+is computed by querying the [Google Maps Distance Matrix API](https://developers.google.com/maps/documentation/distance-matrix/overview). 
+The code queries the API when a user clicks on the task by calling a function for calling the API. The function is given a taskItem, which users a user ID to access the database, and retrieve the destination location for that task. The user's current location via GPS is stored as well. Then the Maps API query URL is built, including standard formatting and API key authentication, and then an HTTPS GET request is sent to the Maps Distance Matrix API. The API then returns a JSON object containing the results, and the code blocks parse through the JSON object to return the travel time from the function.
+
 ![TaskPlanHome1](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskPlanHome1.png)
 
 ![TaskPlanHome2](https://github.com/ajb601/TaskPlan/blob/main/docs/images/TaskPlanHome2.png)
