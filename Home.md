@@ -99,7 +99,7 @@ Here are how TaskPlan's database structure is designed and implement in the Fire
 }
 ```
 ### How the schema is seen in the database
-[TaskPlan Firebase Schema Screenshot](https://github.com/ajb601/TaskPlan/blob/main/docs/images/taskplanschemafirebase.png)
+![TaskPlan Firebase Schema Screenshot](https://github.com/ajb601/TaskPlan/blob/main/docs/images/taskplanschemafirebase.png)
 
 <!---
 Screenshots of app screens and their supporting blocks. Complex blocks
